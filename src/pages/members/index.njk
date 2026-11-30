@@ -24,7 +24,7 @@ permalink: "/members/index.html"
 
 <div id="timeline">
 
-  {% for post in collections.posts | sort(true) %}
+  {% for post in collections.posts | reverse %}
 
     {# horse_id に一致する馬データを探す #}
     {% set horse = null %}

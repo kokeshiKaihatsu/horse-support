@@ -87,6 +87,45 @@
       </div>
     </div>
   
+    <div class="horse-card" data-id="soni">
+
+      <!-- 編集ボタン（インライン編集用） -->
+      <button class="edit-btn" style="display:none;">✏️</button>
+
+      <!-- 通常表示 -->
+      <div class="view-mode">
+        <h3>ソニちゃん</h3>
+        <img src="/images/horses/soni.jpg" alt="ソニちゃん">
+        <div class="horse-info">
+          <p><strong>誕生日　：</strong> 2016/06/06</p>
+          <p><strong>年齢　　：</strong> 10</p>
+          <p><strong>特徴　　：</strong> ソニちゃんはリトレーニングで乗馬になります
+</p>
+        </div>
+      </div>
+     <!-- 編集モード（最初は非表示） -->
+      <div class="edit-mode" style="display:none;">
+        <label>名前</label>
+        <input type="text" class="edit-name" value="ソニちゃん">
+
+        <label>画像</label>
+        <input type="file" class="edit-image-file" accept="image/*">
+
+        <label>誕生日</label>
+        <input type="text" class="edit-birthday" value="2016/06/06">
+
+        <label>特徴</label>
+        <textarea class="edit-desc">ソニちゃんはリトレーニングで乗馬になります
+</textarea>
+
+        <div class="button-row">
+          <button class="save-btn">保存</button>
+          <button class="delete-btn">削除</button>
+          <button class="cancel-btn">キャンセル</button>
+        </div>
+      </div>
+    </div>
+  
 </div>
 
 <script src="/scripts/admin.js"></script>
